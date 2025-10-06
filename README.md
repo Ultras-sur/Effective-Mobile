@@ -9,6 +9,3 @@ $ typeorm:run-migrations
 
 ## Running the app
 $ npm run start
-
-## Running the app
-$ npm run start
