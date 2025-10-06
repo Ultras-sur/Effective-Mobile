@@ -5,7 +5,7 @@ $ npm install
 $ docker-compose up
 
 ## Migratons
-$ typeorm:run-migrations
+$ npm run typeorm:run-migrations
 
 ## Running the app
 $ npm run start
