@@ -1,11 +1,14 @@
-# Install
-'' npm install
+## Install
+$ npm install
 
-# Make infrastructure
-`` docker-compose up
+## Make infrastructure
+$ docker-compose up
 
-# Migratons
-`` typeorm:run-migrations
+## Migratons
+$ typeorm:run-migrations
 
-# Run project
-`` npm run start
+## Running the app
+$ npm run start
+
+## Running the app
+$ npm run start
